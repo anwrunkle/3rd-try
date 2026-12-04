@@ -1,0 +1,10 @@
+{
+    "name": "Conorstrotmanmumwqvdi.ComUnityXrOpenxr.Editor",
+    "references": [
+      "Conorstrotmanmumwqvdi.ComUnityXrOpenxr"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}

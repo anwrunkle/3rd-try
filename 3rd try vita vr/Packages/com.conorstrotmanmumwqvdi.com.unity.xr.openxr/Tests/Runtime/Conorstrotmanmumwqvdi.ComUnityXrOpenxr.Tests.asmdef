@@ -1,0 +1,11 @@
+{
+    "name": "Conorstrotmanmumwqvdi.ComUnityXrOpenxr.Tests",
+    "references": [
+        "Conorstrotmanmumwqvdi.ComUnityXrOpenxr"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": []
+}
