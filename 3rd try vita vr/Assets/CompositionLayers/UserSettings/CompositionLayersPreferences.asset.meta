@@ -1,5 +1,13 @@
 fileFormatVersion: 2
+<<<<<<< HEAD:3rd try vita vr/Assets/Resources/GDKEditionAutoGen/GDKEdition.asset.meta
+<<<<<<< Updated upstream
+guid: bad18d9eb2ca3324e9dc5237b4656bdb
+=======
+guid: 74738e12e2b1ed046be1659a2eeb93ed
+>>>>>>> Stashed changes
+=======
 guid: 210525bd914d57e41bdf884dbd232b0c
+>>>>>>> 57498cb070b092ddea9ef99cca3c5dfb2fb1a1c5:3rd try vita vr/Assets/CompositionLayers/UserSettings/CompositionLayersPreferences.asset.meta
 NativeFormatImporter:
   externalObjects: {}
   mainObjectFileID: 11400000
