@@ -1,0 +1,14 @@
+{
+    "name": "Conorstrotmanmumwqvdi.ComUnityXrOpenxr.Editor.Tests",
+    "references": [
+        "Conorstrotmanmumwqvdi.ComUnityXrOpenxr.Editor",
+        "Conorstrotmanmumwqvdi.ComUnityXrOpenxr"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}
